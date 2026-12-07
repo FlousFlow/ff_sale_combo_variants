@@ -3,7 +3,7 @@
     <menuitem id="menu_variant_sources"
               name="Smart Variant Sources"
               action="ff_variant_source_action"
-              parent="sale.prod_config_main"
+              parent="sale.product_menu_catalog"
               groups="ff_sale_combo_variants.group_variant_source_user"
               sequence="16"/>
 </odoo>

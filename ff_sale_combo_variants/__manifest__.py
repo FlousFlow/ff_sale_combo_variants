@@ -17,7 +17,7 @@ Replace manual per-variant combo items with Product Template level sources:
     'author': "Flous Flow",
     'website': "https://flousflow.com",
     'category': 'Sales/Sales',
-    'version': '19.0.1.2.0',
+    'version': '20.0.1.0.0',
     'license': 'LGPL-3',
     'images': [
         'static/description/icon.png',
@@ -28,7 +28,7 @@ Replace manual per-variant combo items with Product Template level sources:
     'depends': ['sale_management'],
     'data': [
         'security/security_groups.xml',
-        'security/ir.model.access.csv',
+        'security/ir.access.csv',
         'data/ir_cron_data.xml',
         'views/ff_variant_source_views.xml',
         'views/product_combo_views.xml',

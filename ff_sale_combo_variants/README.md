@@ -2,7 +2,7 @@
 
 **Publisher**: Flous Flow — https://flousflow.com
 
-Smart Template-level Variant Sources for Odoo 19 Combo Products (Sales).
+Smart Template-level Variant Sources for Odoo 20 Combo Products (Sales).
 
 Instead of manually adding every product variant as a Combo Choice item, add the
 **Product Template** once and choose a Variant Mode:
